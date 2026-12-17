@@ -1,0 +1,28 @@
+/* MiChoice vibrant theme (2026-12-17). Loaded after each page's own <style>, so it overrides the old flat-black
+   palette with the home page's look: royal blue to teal with the cafeteria photo's tray colours glowing through,
+   glass cards, orange accent. index.html carries the same values inline. */
+:root{
+  --bg:#0c1f5c;--bg2:rgba(255,255,255,.06);--bg3:rgba(255,255,255,.09);--bg4:rgba(255,255,255,.15);
+  --border:rgba(255,255,255,.14);--border2:rgba(255,255,255,.32);
+  --accent:#fb923c;--accent-d:#f97316;--accent-bg:rgba(251,146,60,.16);--accent-bg2:rgba(251,146,60,.26);
+  --t1:#ffffff;--t2:#dbe4ff;--t3:#aebde8;
+}
+body{
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(ellipse 60% 45% at 8% 4%,rgba(239,68,68,.45),transparent 70%),
+    radial-gradient(ellipse 55% 45% at 95% 12%,rgba(34,197,94,.40),transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 70%,rgba(249,115,22,.32),transparent 70%),
+    radial-gradient(ellipse 55% 45% at 10% 85%,rgba(168,85,247,.32),transparent 70%),
+    linear-gradient(160deg,#102a86 0%,#1d4ed8 38%,#0b6e99 72%,#0f766e 100%);
+  background-attachment:fixed;
+}
+nav{background:rgba(12,31,92,.72);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px)}
+footer{background:rgba(6,16,52,.55)}
+/* Badges and pills were tinted with the old blue. */
+.badge,.hero-badge,.eyebrow-pill{border-color:rgba(251,146,60,.45) !important}
+/* Form fields: readable on the blue. */
+input,select,textarea{background-color:rgba(255,255,255,.10);color:var(--t1);border-color:var(--border2)}
+input::placeholder,textarea::placeholder{color:var(--t3)}
+select option{color:#0b1b4a;background:#fff}
+@media(max-width:768px){body{background-attachment:scroll}}
