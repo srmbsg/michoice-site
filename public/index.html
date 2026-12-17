@@ -8,17 +8,25 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{
-  --bg:#0a0a0a;--bg2:#111111;--bg3:#141414;--bg4:#1a1a1a;
-  --border:#1f1f1f;--border2:#2a2a2a;
-  --accent:#3b82f6;--accent-d:#2563eb;--accent-bg:rgba(59,130,246,.08);--accent-bg2:rgba(59,130,246,.15);
-  --t1:#f5f5f5;--t2:#a3a3a3;--t3:#6b7280;
+  --bg:#0c1f5c;--bg2:rgba(255,255,255,.06);--bg3:rgba(255,255,255,.09);--bg4:rgba(255,255,255,.15);
+  --border:rgba(255,255,255,.14);--border2:rgba(255,255,255,.32);
+  --accent:#fb923c;--accent-d:#f97316;--accent-bg:rgba(251,146,60,.16);--accent-bg2:rgba(251,146,60,.26);
+  --t1:#ffffff;--t2:#dbe4ff;--t3:#aebde8;
   --font:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;
 }
-body{font-family:var(--font);background:var(--bg);color:var(--t1);line-height:1.6}
+body{font-family:var(--font);color:var(--t1);line-height:1.6;background-color:var(--bg);
+  /* Vibrant backdrop: the tray colors from the cafeteria photo (apple red, broccoli green, orange) glowing over royal blue to teal. */
+  background-image:
+    radial-gradient(ellipse 60% 45% at 8% 4%,rgba(239,68,68,.45),transparent 70%),
+    radial-gradient(ellipse 55% 45% at 95% 12%,rgba(34,197,94,.40),transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 70%,rgba(249,115,22,.32),transparent 70%),
+    radial-gradient(ellipse 55% 45% at 10% 85%,rgba(168,85,247,.32),transparent 70%),
+    linear-gradient(160deg,#102a86 0%,#1d4ed8 38%,#0b6e99 72%,#0f766e 100%);
+  background-attachment:fixed}
 a{color:inherit;text-decoration:none}
 
 /* NAV */
-nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100}
+nav{background:rgba(12,31,92,.72);backdrop-filter:saturate(160%) blur(12px);-webkit-backdrop-filter:saturate(160%) blur(12px);border-bottom:1px solid var(--border);padding:0 2rem;position:sticky;top:0;z-index:100}
 .nav-inner{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
 .logo{font-size:1.2rem;font-weight:700;letter-spacing:-.02em}
 .logo .mi{color:var(--accent)}
@@ -29,10 +37,13 @@ nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:0 2rem;p
 .nav-cta:hover{background:var(--accent-d) !important;color:#000 !important}
 
 /* HERO */
-.hero{max-width:1200px;margin:0 auto;padding:5rem 2rem 4rem}
-.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-bg);border:1px solid rgba(59,130,246,.3);color:var(--accent);font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .8rem;border-radius:20px;margin-bottom:1.5rem}
+.hero{max-width:1200px;margin:0 auto;padding:4.5rem 2rem 4rem;display:grid;grid-template-columns:1.05fr 1fr;gap:3.5rem;align-items:center}
+.hero-photo{position:relative}
+.hero-photo::before{content:'';position:absolute;inset:-14px;border-radius:26px;background:linear-gradient(135deg,#ef4444,#f59e0b,#22c55e,#3b82f6);filter:blur(22px);opacity:.75;z-index:0}
+.hero-photo img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:20px;border:4px solid rgba(255,255,255,.9);box-shadow:0 30px 60px -20px rgba(0,0,0,.55)}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-bg);border:1px solid rgba(251,146,60,.45);color:#fed7aa;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:.35rem .8rem;border-radius:20px;margin-bottom:1.5rem}
 .hero h1{font-size:clamp(2.2rem,5vw,3.8rem);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:1.25rem}
-.hero h1 .orange{color:var(--accent)}
+.hero h1 .orange{background:linear-gradient(90deg,#fdba74,#fb923c 45%,#facc15);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p{font-size:1.1rem;color:var(--t2);max-width:620px;margin-bottom:2.5rem;line-height:1.75}
 .hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
 .btn-primary{background:var(--accent);color:#000;padding:.75rem 1.75rem;border-radius:5px;font-weight:700;font-size:.95rem;transition:background .2s}
@@ -56,7 +67,7 @@ nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:0 2rem;p
 
 /* PRODUCT GRID */
 .product-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem}
-.product-card{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:1.75rem;transition:border-color .2s,background .2s;position:relative;overflow:hidden}
+.product-card{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:1.75rem;transition:border-color .2s,background .2s;position:relative;overflow:hidden}
 .product-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--accent);opacity:0;transition:opacity .2s}
 .product-card:hover{border-color:var(--border2);background:var(--bg4)}
 .product-card:hover::before{opacity:1}
@@ -87,7 +98,7 @@ nav{background:var(--bg2);border-bottom:1px solid var(--border);padding:0 2rem;p
 .cta-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
 
 /* FOOTER */
-footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2rem}
+footer{background:rgba(6,16,52,.55);border-top:1px solid var(--border);padding:3rem 2rem}
 .footer-inner{max-width:1200px;margin:0 auto}
 .footer-top{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:3rem;margin-bottom:2.5rem}
 .footer-brand .logo{font-size:1.1rem;font-weight:700;margin-bottom:.75rem;display:block}
@@ -113,7 +124,11 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2re
 .screenshot-caption strong{color:var(--t1);display:block;margin-bottom:.2rem;font-size:.85rem}
 
 /* RESPONSIVE */
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;gap:2.5rem;padding-top:3rem}
+}
 @media(max-width:768px){
+  body{background-attachment:scroll}
   .nav-links{display:none}
   .about-inner{grid-template-columns:1fr}
   .footer-top{grid-template-columns:1fr 1fr}
@@ -138,8 +153,9 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2re
   </div>
 </nav>
 
-<section style="background:var(--bg)">
+<section>
   <div class="hero">
+    <div class="hero-text">
     <div class="hero-badge">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
       35+ Years in K-12 Child Nutrition
@@ -149,6 +165,13 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2re
     <div class="hero-actions">
       <a href="products.html" class="btn-primary">Explore Products</a>
       <a href="contactus.html" class="btn-secondary">Request a Demo</a>
+    </div>
+    </div>
+    <div class="hero-photo">
+      <picture>
+        <source srcset="images/cafeteria-hero.webp" type="image/webp">
+        <img src="images/cafeteria-hero.jpg" width="1600" height="1200" alt="Students smiling over healthy school lunch trays in a bright cafeteria, with a cashier at the serving line" fetchpriority="high">
+      </picture>
     </div>
   </div>
 </section>
