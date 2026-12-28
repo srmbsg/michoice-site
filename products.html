@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Complete suite of K-12 school food service software — eMeal POS, COMS-PRO, FAR-Apps, EZ-Task Inventory, and more from MiChoice Technology Systems.">
+<meta name="description" content="K-12 school food service software from MiChoice Technology Systems: point of sale, central office, menus, inventory, time and attendance, free and reduced applications, and online meal payments.">
 <title>Products | MiChoice Technology Systems</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
@@ -68,7 +68,12 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2re
 .footer-bottom .accent{color:var(--accent)}
 
 .product-screenshot{margin-top:1.25rem;border-radius:6px;overflow:hidden;border:1px solid var(--border);box-shadow:0 4px 24px rgba(0,0,0,.4)}
-.product-screenshot img{width:100%;display:block}
+.product-screenshot img{width:100%;height:auto;display:block}
+.product-row{scroll-margin-top:80px}
+.product-row-body{min-width:0}
+.jump{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.75rem;list-style:none}
+.jump a{display:inline-block;border:1px solid var(--border2);border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:600;color:var(--t1)}
+.jump a:hover{border-color:var(--accent);color:var(--accent)}
 .product-screenshot figcaption{background:var(--bg4);border-top:1px solid var(--border);padding:.6rem .9rem;font-size:.78rem;color:var(--t3);line-height:1.4}
 
 @media(max-width:768px){
@@ -98,220 +103,276 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:3rem 2re
 <div class="page-hero">
   <div class="eyebrow">Products</div>
   <h1>The Complete K-12 Child Nutrition Suite</h1>
-  <p>Every module is designed to stand alone or operate as part of a fully integrated district-wide system — all built on a single shared data source, all USDA compliant, all built for the realities of school food service.</p>
+  <p>Nine products for the serving line, the central office and the families you feed. They share the same students, menus and stock, so a number entered once is the same number everywhere.</p>
   <div style="margin-top:1.5rem"><a href="https://www.youtube.com/watch?v=oE1NWki9Lpk" class="btn-secondary" target="_blank" rel="noopener">Watch the Whole System</a></div>
+  <ul class="jump" aria-label="Jump to a product">
+    <li><a href="#pos">Point of Sale</a></li>
+    <li><a href="#manager">Manager</a></li>
+    <li><a href="#micoms">miComs</a></li>
+    <li><a href="#menus">Menus</a></li>
+    <li><a href="#inventory">Inventory</a></li>
+    <li><a href="#mitimes">miTimes</a></li>
+    <li><a href="#free-reduced">Free &amp; Reduced</a></li>
+    <li><a href="#meal-money">Meal Money</a></li>
+    <li><a href="#parent-portal">Parent Portal</a></li>
+  </ul>
 </div>
 
 <hr class="divider">
 
 <div class="suite-section">
 
-  <div class="suite-label"><h2>Cafeteria Front Line</h2></div>
+  <div class="suite-label"><h2>In the Cafeteria</h2></div>
 
-  <div class="product-row">
+  <div class="product-row" id="pos">
     <div class="product-row-meta">
-      <div class="badge">miMeal <span style="font-weight:400;font-size:.68em;opacity:.55">(eMeal)</span></div>
+      <div class="badge">miMeal <span style="font-weight:400;font-size:.78em;opacity:.9">(eMeal)</span></div>
       <h3>Touch Screen Point of Sale</h3>
-      <div class="tagline">The serving line, optimized.</div>
+      <div class="tagline">Scan, check, serve.</div>
       <a href="pointofsalesystems.html" class="learn">View Details →</a>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=mrLjv-95tYg" class="learn" target="_blank" rel="noopener">Watch: Point of Sale</a>
+      </div>
+    </div>
+    <div class="product-row-body">
+      <p>A student scans a card or gives an ID, and the cashier sees the balance, the photo and any dietary note. The right meal for that student rings up by itself. Add a snack, press one key, and the account is up to date before the next student steps up.</p>
+      <ul class="feature-list">
+        <li>Scan a card, type an ID or use the roster</li>
+        <li>Breakfast, lunch, snack and after school</li>
+        <li>Eligibility shown to the cashier as a colored dot</li>
+        <li>Account, cash and deposits at the register</li>
+        <li>Cashiers sign in with a PIN</li>
+        <li>Training mode for new staff</li>
+      </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/pos.webp" target="_blank" rel="noopener"><img src="screenshots/2026/pos.webp" width="1600" height="1054" alt="Register screen with a student account open, menu keys and a $3.75 total" loading="lazy"></a>
+        <figcaption>Ringing a lunch and a side at Register 1. Sample district data.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="product-row" id="manager">
+    <div class="product-row-meta">
+      <div class="badge">Manager</div>
+      <h3>Cafeteria Manager</h3>
+      <div class="tagline">Close the day with the numbers in hand.</div>
+      <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=lojMKO9hP0c" class="learn" target="_blank" rel="noopener">Watch: Manager</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>eMeal is MiChoice's flagship cafeteria POS — a client/server system that runs on any Windows-based touch screen PC. It handles lunch line throughput, serving line accounting, eligibility status verification, and generates a comprehensive library of child nutrition management reports — all while meeting every applicable government regulation.</p>
+      <p>The back office for each school. Managers count the drawers at the end of the day, see any overage or shortage by register, and print the reports the district asks for. The figures come straight from the registers, so nobody types them in twice.</p>
       <ul class="feature-list">
-        <li>Windows touch screen compatible</li>
-        <li>Client/server architecture</li>
-        <li>Real-time eligibility status</li>
-        <li>Comprehensive management reports</li>
-        <li>USDA regulation compliant</li>
-        <li>Integrates with COMS-PRO &amp; FAR-Apps</li>
+        <li>End of day drawer count by register</li>
+        <li>USDA Daily Record of Income</li>
+        <li>Meal counts by service and serving line</li>
+        <li>Voids, refunds and added funds</li>
+        <li>Low funds letters</li>
+        <li>Food and labor cost for each day</li>
       </ul>
       <figure class="product-screenshot">
-        <img src="screenshots/ss_pos_terminal.png" alt="MiMeals POS Terminal — 3-panel serving interface" loading="lazy">
-        <figcaption>MiMeals POS Terminal — 3-panel serving interface at 1,000+ students/hour</figcaption>
+        <a href="screenshots/2026/manager.webp" target="_blank" rel="noopener"><img src="screenshots/2026/manager.webp" width="1600" height="956" alt="USDA Daily Record of Income report for an elementary school" loading="lazy"></a>
+        <figcaption>The USDA Daily Record of Income for one school. Sample district data.</figcaption>
       </figure>
     </div>
   </div>
 
-  <div class="suite-label" style="margin-top:3rem"><h2>Central Office &amp; Administration</h2></div>
+  <div class="suite-label" style="margin-top:3rem"><h2>In the Central Office</h2></div>
 
-  <div class="product-row">
+  <div class="product-row" id="micoms">
     <div class="product-row-meta">
-      <div class="badge">miComs <span style="font-weight:400;font-size:.68em;opacity:.55">(COMS-PRO)</span></div>
-      <h3>Central Office Management Software</h3>
-      <div class="tagline">The hub of district nutrition data.</div>
+      <div class="badge">miComs <span style="font-weight:400;font-size:.78em;opacity:.9">(COMS-PRO)</span></div>
+      <h3>Central Office Management</h3>
+      <div class="tagline">The whole district on one screen.</div>
       <a href="centralmgmtsoftware.html" class="learn">View Details →</a>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=7Y_i-JGszpM" class="learn" target="_blank" rel="noopener">Watch: miComs</a>
         <a href="https://www.youtube.com/watch?v=sOwKHSQ6qS4" class="learn" target="_blank" rel="noopener">Watch: Central Office</a>
+      </div>
+    </div>
+    <div class="product-row-body">
+      <p>One student roster, one set of prices and one place to see every school. miComs builds the monthly reimbursement claim from the meals the registers served and checks it before you submit. It also puts food cost, labor cost and meals per labor hour side by side for each school.</p>
+      <ul class="feature-list">
+        <li>Monthly claim with edit checks</li>
+        <li>Food cost, labor cost and MPLH by school</li>
+        <li>Direct certification file import</li>
+        <li>CEP calculator and Provision 2</li>
+        <li>Verification cases and letters</li>
+        <li>Users and access by school</li>
+      </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/micoms.webp" target="_blank" rel="noopener"><img src="screenshots/2026/micoms.webp" width="1600" height="956" alt="Costs and meals per labor hour report comparing four schools" loading="lazy"></a>
+        <figcaption>Meals, labor, food cost and cost per meal by school for December 7 to 22. Sample district data.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="product-row" id="menus">
+    <div class="product-row-meta">
+      <div class="badge">Menus</div>
+      <h3>Menu Planning</h3>
+      <div class="tagline">Plan the month. See what meets the pattern.</div>
+      <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=zNYpyT0tKy8" class="learn" target="_blank" rel="noopener">Watch: Menus</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>COMS-PRO is the data backbone of every MiChoice deployment. It serves the district child nutrition department as a common data source for centralized F&amp;R application processing, district-wide meal accountability, and government reporting. Bi-directional real-time data transfer connects the central office to every cafeteria POS across the district's WAN — automatically.</p>
+      <p>Build breakfast and lunch menus for each school and see right away whether each day has all five meal components. Recipes link to the items in your stockroom, so the menu you plan is also the food you need to order.</p>
       <ul class="feature-list">
-        <li>Real-time bi-directional data transfer</li>
-        <li>District-wide WAN integration</li>
-        <li>Centralized F&amp;R processing</li>
-        <li>Government reporting</li>
-        <li>Meal accountability tracking</li>
-        <li>Connects all MiChoice modules</li>
+        <li>Daily component and minimum checks</li>
+        <li>Calories, sodium and saturated fat</li>
+        <li>Allergen report</li>
+        <li>Recipes and production sheets</li>
+        <li>Copy a plan to reuse it</li>
+        <li>Printable menus and shopping lists</li>
       </ul>
       <figure class="product-screenshot">
-        <img src="screenshots/ss_dashboard.png" alt="Manager Dashboard — miAgentic Production Advisor" loading="lazy">
-        <figcaption>Manager Dashboard — miAgentic Production Advisor surfaces daily insights for directors</figcaption>
+        <a href="screenshots/2026/menus.webp" target="_blank" rel="noopener"><img src="screenshots/2026/menus.webp" width="1600" height="956" alt="December lunch menu plan with each day marked five of five components" loading="lazy"></a>
+        <figcaption>A published December lunch menu with the component check on each day. Sample district data.</figcaption>
       </figure>
     </div>
   </div>
 
-  <div class="product-row">
+  <div class="product-row" id="inventory">
     <div class="product-row-meta">
-      <div class="badge">miInventory <span style="font-weight:400;font-size:.68em;opacity:.55">(EZ-Task)</span></div>
-      <h3>Inventory Control Software</h3>
-      <div class="tagline">300+ reports. Zero manual extensions.</div>
+      <div class="badge">miInventory <span style="font-weight:400;font-size:.78em;opacity:.9">(EZ-Task)</span></div>
+      <h3>Inventory &amp; Purchasing</h3>
+      <div class="tagline">Know what you need before you run out.</div>
       <a href="inventorysoftware.html" class="learn">View Details →</a>
     </div>
     <div class="product-row-body">
-      <p>EZ-Task is the most comprehensive cafeteria inventory tool in K-12 food service. Child nutrition directors can track items, quantities, cost of goods, reorder levels, commodity cross-references, purchasing, and receiving — all with automated reporting that eliminates the hours of manual inventory extension work that used to dominate the end of every period.</p>
+      <p>The six week lookahead reads your planned menus and recent sales, works out the food each school needs, and compares it with what is on the shelf. It uses stock on hand first, then extra stock from another school, and only then suggests buying. After each day it shows how close the plan came to what was served.</p>
       <ul class="feature-list">
-        <li>300+ standard reports</li>
-        <li>Cost of goods tracking</li>
-        <li>Suggested reorder automation</li>
-        <li>Commodity item cross-references</li>
-        <li>Purchasing &amp; receiving</li>
-        <li>Kitchen module integration</li>
+        <li>Six week forecast from your own menus</li>
+        <li>Transfers between schools before buying</li>
+        <li>USDA commodities used first</li>
+        <li>Requisition, approval and purchase order</li>
+        <li>Barcode scanning to receive and count</li>
+        <li>Stock value at first in, first out cost</li>
       </ul>
       <figure class="product-screenshot">
-        <img src="screenshots/ss_reports.png" alt="miReports — Daily Participation analytics" loading="lazy">
-        <figcaption>miReports — District analytics with 7 CFR 245 compliant eligibility visualization</figcaption>
+        <a href="screenshots/2026/inventory.webp" target="_blank" rel="noopener"><img src="screenshots/2026/inventory.webp" width="1600" height="956" alt="Menu lookahead page comparing projected and actual servings by item" loading="lazy"></a>
+        <figcaption>Planned servings next to what was really served. Sample district data.</figcaption>
       </figure>
     </div>
   </div>
 
-  <div class="product-row">
+  <div class="product-row" id="mitimes">
     <div class="product-row-meta">
-      <div class="badge">miTimes <span style="font-weight:400;font-size:.68em;opacity:.55">(ETC)</span></div>
-      <h3>Time &amp; Attendance Software</h3>
-      <div class="tagline">Every PC becomes a time clock.</div>
+      <div class="badge">miTimes <span style="font-weight:400;font-size:.78em;opacity:.9">(ETC)</span></div>
+      <h3>Time &amp; Attendance</h3>
+      <div class="tagline">From the time clock to payroll.</div>
       <a href="timeandattendancesoftware.html" class="learn">View Details →</a>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=hOOeCGxN-Bo" class="learn" target="_blank" rel="noopener">Watch: miTimes</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>ETC transforms any computer — including the cafeteria POS terminal — into a fully functional time clock. Employee time card preparation is automated, gross wages are calculated, and all employee data is maintained in a centralized database. The reporting suite gives directors the real-time workforce data they need to make accurate staffing decisions.</p>
+      <p>Kitchen staff clock in on a shared screen. Managers approve hours, handle time off and see overtime while there is still time to act on it. The same hours feed meals per labor hour, so labor cost is a real figure and not a guess.</p>
       <ul class="feature-list">
-        <li>Uses existing POS hardware</li>
-        <li>Automated time card preparation</li>
-        <li>Gross wages calculation</li>
-        <li>Centralized employee database</li>
-        <li>Time clock punch tracking</li>
-        <li>Attendance reporting</li>
+        <li>Shared time clock with a PIN pad</li>
+        <li>Weekly schedules and daily roster</li>
+        <li>Time off requests and substitutes</li>
+        <li>Overtime alert</li>
+        <li>Labor cost by position and employee</li>
+        <li>Payroll export file</li>
       </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/mitimes.webp" target="_blank" rel="noopener"><img src="screenshots/2026/mitimes.webp" width="1600" height="956" alt="Labor cost report by position for the December 7 to 20 pay period" loading="lazy"></a>
+        <figcaption>Labor cost by position for a two week pay period. Sample district data.</figcaption>
+      </figure>
     </div>
   </div>
 
-  <div class="suite-label" style="margin-top:3rem"><h2>Free &amp; Reduced Eligibility</h2></div>
+  <div class="suite-label" style="margin-top:3rem"><h2>For Families</h2></div>
 
-  <div class="product-row">
+  <div class="product-row" id="free-reduced">
     <div class="product-row-meta">
-      <div class="badge">miFAR <span style="font-weight:400;font-size:.68em;opacity:.55">(FAR-Apps)</span></div>
-      <h3>F&amp;R Application Processing</h3>
-      <div class="tagline">Automate eligibility. Maximize funding.</div>
-      <a href="feereducedapplicationssoftware.html" class="learn">View Details →</a>
+      <div class="badge">miFAR <span style="font-weight:400;font-size:.78em;opacity:.9">(FAR-Apps)</span></div>
+      <h3>Free &amp; Reduced Applications</h3>
+      <div class="tagline">Apply in about ten minutes. No account needed.</div>
+      <div class="watch-links" style="margin-top:0">
+        <a href="feereducedapplicationssoftware.html" class="learn">Processing Details →</a>
+        <a href="onlinefreeandreducedapplications.html" class="learn">Online Application Details →</a>
+      </div>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=HTsH3jix4qY" class="learn" target="_blank" rel="noopener">Watch: Free &amp; Reduced</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>FAR-Apps automates the entire school lunch program eligibility process — from application intake through status determination and POS update. Eligibility status changes propagate in real time to every cafeteria POS across the district. The result: reduced administrative labor, maximum federal funding capture, and a complete audit trail for compliance reviews.</p>
+      <p>Families fill in one short application for every student in the household, from a phone or a computer, and can look up its status later. Staff review it, enter paper forms in the same place, and send the decision letter. Once approved, the new status is the one the register uses.</p>
       <ul class="feature-list">
-        <li>End-to-end eligibility automation</li>
-        <li>Real-time POS status updates</li>
-        <li>National school lunch compliance</li>
-        <li>Complete audit trail</li>
-        <li>Maximum funding assurance</li>
-        <li>COMS-PRO integrated</li>
+        <li>Online and paper applications together</li>
+        <li>Letters in English or Spanish</li>
+        <li>Families can check status online</li>
+        <li>Verification notices and replies</li>
+        <li>Direct certification letters</li>
+        <li>Reports by school, grade and status</li>
       </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/free-reduced.webp" target="_blank" rel="noopener"><img src="screenshots/2026/free-reduced.webp" width="1600" height="1080" alt="Free and reduced meal application start page for families" loading="lazy"></a>
+        <figcaption>What a family sees first.</figcaption>
+      </figure>
     </div>
   </div>
 
-  <div class="product-row">
+  <div class="product-row" id="meal-money">
     <div class="product-row-meta">
-      <div class="badge">Online F&amp;R</div>
-      <h3>Online Application Portal</h3>
-      <div class="tagline">Digital applications. Instant processing.</div>
-      <a href="onlinefreeandreducedapplications.html" class="learn">View Details →</a>
-    </div>
-    <div class="product-row-body">
-      <p>The online F&amp;R application portal allows families to submit eligibility applications digitally — from any device, at any time. Digital submissions flow directly into FAR-Apps for processing, eliminating paper, reducing data entry error, and accelerating the determination timeline. Higher submission rates, lower processing cost, faster funding.</p>
-      <ul class="feature-list">
-        <li>24/7 online submission</li>
-        <li>Any device, any browser</li>
-        <li>Direct FAR-Apps integration</li>
-        <li>Reduces paper and data entry</li>
-        <li>Faster determination timeline</li>
-        <li>Higher family participation rates</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="suite-label" style="margin-top:3rem"><h2>Parent &amp; Online Services</h2></div>
-
-  <div class="product-row">
-    <div class="product-row-meta">
-      <div class="badge">miMealMoney <span style="font-weight:400;font-size:.68em;opacity:.55">(mymealmoney.com)</span></div>
-      <h3>Online Patron Meal Payments</h3>
-      <div class="tagline">Pay online. Zero manual entry.</div>
+      <div class="badge">miMealMoney <span style="font-weight:400;font-size:.78em;opacity:.9">(mymealmoney.com)</span></div>
+      <h3>Online Meal Payments</h3>
+      <div class="tagline">Money on the account the register reads.</div>
       <a href="onlinemealpayment.html" class="learn">View Details →</a>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=NCwpQpC0U-I" class="learn" target="_blank" rel="noopener">Watch: Meal Money</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>Parents can visit mymealmoney.com to pay their student's meal account using credit or debit card via the district's personalized secure web store. A simple daily import eliminates all manual data entry. Fund accounting reports make reconciliation effortless.</p>
+      <p>Parents link their children, see each balance and add money by card. The payment goes to the same account the register uses, so there is no file to import the next morning.</p>
       <ul class="feature-list">
-        <li>Credit and debit card payments</li>
-        <li>Secure online processing</li>
-        <li>District-branded web store</li>
-        <li>Daily automated import</li>
-        <li>Fund accounting reports</li>
-        <li>Automatic balance updates</li>
+        <li>Several children in one payment</li>
+        <li>Low balance emails, with an amount the parent sets</li>
+        <li>English and Spanish</li>
+        <li>Payment history</li>
+        <li>Refunds handled by district staff</li>
+        <li>The district sets payment limits</li>
       </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/meal-money.webp" target="_blank" rel="noopener"><img src="screenshots/2026/meal-money.webp" width="1600" height="622" alt="Parent page showing two children and their meal balances" loading="lazy"></a>
+        <figcaption>Two children on one parent account, with a low balance flagged. Sample data.</figcaption>
+      </figure>
     </div>
   </div>
 
-  <div class="product-row">
+  <div class="product-row" id="parent-portal">
     <div class="product-row-meta">
       <div class="badge">Parent Portal</div>
-      <h3>Online Meal Account Retrieval</h3>
-      <div class="tagline">Balance transparency. Parent confidence.</div>
+      <h3>Balance Lookup for Parents</h3>
+      <div class="tagline">A quick answer without a phone call.</div>
       <a href="onlinemealaccountretrieval.html" class="learn">View Details →</a>
       <div class="watch-links">
         <a href="https://www.youtube.com/watch?v=ev27xCbYWdM" class="learn" target="_blank" rel="noopener">Watch: Parent Portal</a>
       </div>
     </div>
     <div class="product-row-body">
-      <p>Give parents 24/7 visibility into their student's meal account. Current balance, transaction history, and proactive low-balance alerts — all accessible through a secure online portal. Reduces the volume of front-office balance inquiries while improving the family experience.</p>
+      <p>A parent types the student ID and last name and sees the balance, with a button to add funds. There is no password to remember. The page never spells out a child's meal benefit.</p>
       <ul class="feature-list">
-        <li>24/7 online balance access</li>
-        <li>Full transaction history</li>
-        <li>Low-balance email alerts</li>
-        <li>Reduces office inquiries</li>
-        <li>Secure parent authentication</li>
-        <li>Multi-student household support</li>
+        <li>Balance by student ID and last name</li>
+        <li>Recent transactions</li>
+        <li>Link to add funds</li>
+        <li>Link to the meal application</li>
       </ul>
+      <figure class="product-screenshot">
+        <a href="screenshots/2026/parent-portal.webp" target="_blank" rel="noopener"><img src="screenshots/2026/parent-portal.webp" width="1600" height="889" alt="Parent portal page showing one student balance and an add funds button" loading="lazy"></a>
+        <figcaption>A balance lookup. Sample data.</figcaption>
+      </figure>
     </div>
   </div>
 
   <div class="integration-note">
-    <h3>Everything Works Together</h3>
-    <p>MiChoice's suite shares a single data source. Add one module or the entire stack — every piece integrates in real time across your district's network. No manual data transfer. No synchronization delays. One system of record for K-12 child nutrition.</p>
-    <a href="contactus.html" class="btn-primary" style="margin-right:1rem">Schedule a Demo</a>
-    <a href="services.html" class="btn-secondary">Implementation Details</a>
+    <h3>One Lunch, Counted Once</h3>
+    <p>A lunch rung at the register updates the student's account, counts toward the monthly claim, takes the food out of stock and shows up in cost per meal. Start with the products you need and add the rest when you are ready.</p>
+    <a href="contactus.html" class="btn-primary" style="margin:0 .5rem .75rem">Schedule a Demo</a>
+    <a href="services.html" class="btn-secondary" style="margin:0 .5rem .75rem">Implementation Details</a>
   </div>
 
 </div>
