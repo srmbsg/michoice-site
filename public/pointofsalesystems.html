@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="eMeal Touch Screen Point of Sale — MiChoice's cafeteria POS for K-12 school food service. Client/server, USDA compliant, comprehensive reporting.">
-<title>miMeal (eMeal) POS | MiChoice Technology Systems</title>
+<meta name="description" content="miMeal touch screen point of sale for K-12 cafeterias: automatic meal pricing, second plate warning, student balances, cash and deposits, and offline service.">
+<title>miMeal (eMeal) Point of Sale | MiChoice Technology Systems</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--bg:#0a0a0a;--bg2:#111111;--bg3:#141414;--bg4:#1a1a1a;--border:#1f1f1f;--border2:#2a2a2a;--accent:#3b82f6;--accent-d:#2563eb;--accent-bg:rgba(59,130,246,.08);--t1:#f5f5f5;--t2:#a3a3a3;--t3:#6b7280;--font:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif}
@@ -55,176 +55,88 @@ footer{background:var(--bg2);border-top:1px solid var(--border);padding:2.5rem 2
 .footer-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
 .footer-inner p{font-size:.82rem;color:var(--t3)}.accent{color:var(--accent)}
 @media(max-width:768px){.nav-links{display:none}.product-hero{grid-template-columns:1fr}.prose-section{grid-template-columns:1fr}.footer-inner{flex-direction:column;gap:.5rem;text-align:center}}
+.shot{border:1px solid var(--border2);border-radius:8px;overflow:hidden;background:var(--bg3)}
+.shot img{width:100%;height:auto;display:block}
+.shot figcaption{padding:.7rem 1rem;font-size:.82rem;color:var(--t2)}
+.shots{max-width:1200px;margin:0 auto;padding:1rem 2rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.shots h2{font-size:1.25rem;font-weight:800;letter-spacing:-.02em;margin-bottom:.5rem}
+.shots p{color:var(--t2);font-size:.95rem;line-height:1.75;margin-bottom:1.1rem}
+.shots>div,.product-hero>*,.prose-section>*{min-width:0}
+.sidebar-card li a{color:var(--accent)}
+.product-hero .badge{gap:.4rem}
+@media(max-width:768px){.shots{grid-template-columns:1fr}.product-hero,.prose-section{gap:2rem}}
 </style>
 <link rel="stylesheet" href="theme.css">
 </head>
 <body>
 <nav><div class="nav-inner"><a href="index.html" class="logo"><span class="mi">Mi</span>Choice Technology Systems</a><ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="aboutus.html">About</a></li><li><a href="products.html">Products</a></li><li><a href="services.html">Services</a></li><li><a href="support.html">Support</a></li><li><a href="contactus.html" class="nav-cta">Contact Us</a></li></ul></div></nav>
 
-<div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="products.html">Products</a><span>›</span>miMeal <span style="font-weight:400;font-size:.68em;opacity:.55">(eMeal)</span> POS</div>
+<div class="breadcrumb"><a href="index.html">Home</a><span>›</span><a href="products.html">Products</a><span>›</span>miMeal <span style="font-weight:400;font-size:.78em;opacity:.9">(eMeal)</span> Point of Sale</div>
 
 <div class="product-hero">
   <div class="product-hero-text">
-    <div class="badge">miMeal <span style="font-weight:400;font-size:.68em;opacity:.55">(eMeal)</span></div>
-    <h1>Touch Screen Point of Sale System</h1>
-    <p>The serving line runs on eMeal. MiChoice's flagship cafeteria POS combines speed, accuracy, and full USDA compliance in a client/server system that operates on any Windows-based touch screen PC.</p>
+    <div class="badge">miMeal <span style="font-weight:400;font-size:.78em;opacity:.9">(eMeal)</span></div>
+    <h1>Touch Screen Point of Sale</h1>
+    <p>The cashier scans a card and sees who the student is, what is in the account and any dietary note. The right meal rings up by itself. One key finishes the sale, and the new balance is there before the next student steps up.</p>
     <div class="product-hero-actions">
       <a href="contactus.html" class="btn-primary">Request a Demo</a>
       <a href="https://www.youtube.com/watch?v=mrLjv-95tYg" class="btn-secondary" target="_blank" rel="noopener">Watch the Walkthrough</a>
       <a href="products.html" class="btn-secondary">← All Products</a>
     </div>
   </div>
-  <div class="product-card-visual" style="padding:0;overflow:hidden;border-radius:10px;">
-<svg viewBox="0 0 560 382" xmlns="http://www.w3.org/2000/svg" style="display:block;width:100%;height:auto;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif">
-  <!-- Outer bezel -->
-  <rect width="560" height="382" fill="#111827"/>
-  <!-- Title bar -->
-  <rect x="0" y="0" width="560" height="22" fill="#1e3a5f"/>
-  <text x="10" y="15" fill="#e2e8f0" font-size="11" font-weight="700">eMeal POS</text>
-  <text x="82" y="15" fill="#94a3b8" font-size="11">— ONLINE MODE</text>
-  <circle cx="536" cy="11" r="5" fill="#22c55e"><animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/></circle>
-  <text x="524" y="15" fill="#22c55e" font-size="7.5" text-anchor="end">LIVE</text>
-  <!-- LEFT PANEL -->
-  <rect x="0" y="22" width="110" height="336" fill="#0f172a"/>
-  <rect x="4" y="26" width="102" height="15" fill="#1e293b" rx="2"/>
-  <text x="55" y="37" fill="#475569" font-size="7.5" text-anchor="middle">Student ID / PIN</text>
-  <text x="55" y="56" fill="#f1f5f9" font-size="10" font-weight="700" text-anchor="middle">Ace Smith</text>
-  <rect x="22" y="61" width="66" height="56" fill="#1e3a5f" rx="3"/>
-  <text x="55" y="86" fill="#3b82f6" font-size="9" text-anchor="middle">PHOTO</text>
-  <text x="55" y="100" fill="#60a5fa" font-size="7.5" text-anchor="middle">ID: 14823</text>
-  <rect x="21" y="123" width="68" height="14" fill="#1d4ed8" rx="2"/>
-  <text x="55" y="134" fill="#dbeafe" font-size="8.5" font-weight="700" text-anchor="middle">FULL PAY</text>
-  <rect x="4" y="142" width="102" height="15" fill="#1e293b" rx="2"/>
-  <text x="55" y="153" fill="#93c5fd" font-size="8.5" text-anchor="middle">Accounts</text>
-  <rect x="4" y="160" width="102" height="15" fill="#1e293b" rx="2"/>
-  <text x="55" y="171" fill="#93c5fd" font-size="8.5" text-anchor="middle">Show Roster</text>
-  <rect x="4" y="178" width="102" height="15" fill="#7f1d1d" rx="2"/>
-  <text x="55" y="189" fill="#fca5a5" font-size="7.5" text-anchor="middle">Exit Meal Service</text>
-  <!-- CENTER PANEL -->
-  <rect x="110" y="22" width="320" height="336" fill="#0d1117"/>
-  <!-- Row 1 y=23 h=48 -->
-  <rect x="111" y="23" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="44" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Taco Salad</text><text x="142" y="56" fill="#3b82f6" font-size="7" text-anchor="middle">$2.50</text>
-  <rect x="175" y="23" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="44" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Chef Salad</text><text x="206" y="56" fill="#3b82f6" font-size="7" text-anchor="middle">$2.75</text>
-  <rect x="239" y="23" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="44" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Small Salad</text><text x="270" y="56" fill="#3b82f6" font-size="7" text-anchor="middle">$1.50</text>
-  <rect x="303" y="23" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="44" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Ice Cream</text><text x="334" y="56" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <rect x="367" y="23" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="44" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Spirit Drink</text><text x="398" y="56" fill="#3b82f6" font-size="7" text-anchor="middle">$1.00</text>
-  <!-- Row 2 y=72 -->
-  <rect x="111" y="72" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="93" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Chili Bowl</text><text x="142" y="105" fill="#3b82f6" font-size="7" text-anchor="middle">$2.00</text>
-  <rect x="175" y="72" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="93" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Tacos</text><text x="206" y="105" fill="#3b82f6" font-size="7" text-anchor="middle">$2.25</text>
-  <rect x="239" y="72" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="93" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Burrito</text><text x="270" y="105" fill="#3b82f6" font-size="7" text-anchor="middle">$2.25</text>
-  <rect x="303" y="72" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="93" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Pizza Slice</text><text x="334" y="105" fill="#3b82f6" font-size="7" text-anchor="middle">$2.00</text>
-  <rect x="367" y="72" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="93" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Cookie</text><text x="398" y="105" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <!-- Row 3 y=121 -->
-  <rect x="111" y="121" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="142" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Baked Fries</text><text x="142" y="154" fill="#3b82f6" font-size="7" text-anchor="middle">$0.75</text>
-  <rect x="175" y="121" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="141" fill="#e2e8f0" font-size="7" text-anchor="middle">Baked</text><text x="206" y="150" fill="#e2e8f0" font-size="7" text-anchor="middle">Potato</text><text x="206" y="161" fill="#3b82f6" font-size="7" text-anchor="middle">$1.25</text>
-  <rect x="239" y="121" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="141" fill="#e2e8f0" font-size="7" text-anchor="middle">Steak</text><text x="270" y="150" fill="#e2e8f0" font-size="7" text-anchor="middle">Fingers</text><text x="270" y="161" fill="#3b82f6" font-size="7" text-anchor="middle">$2.50</text>
-  <rect x="303" y="121" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="142" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Pizza Small</text><text x="334" y="154" fill="#3b82f6" font-size="7" text-anchor="middle">$1.75</text>
-  <rect x="367" y="121" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="141" fill="#e2e8f0" font-size="7" text-anchor="middle">Bread</text><text x="398" y="150" fill="#e2e8f0" font-size="7" text-anchor="middle">Extra</text><text x="398" y="161" fill="#3b82f6" font-size="7" text-anchor="middle">$0.25</text>
-  <!-- Row 4 y=170 -->
-  <rect x="111" y="170" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="191" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Fruit</text><text x="142" y="203" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <rect x="175" y="170" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="189" fill="#e2e8f0" font-size="7" text-anchor="middle">Chicken</text><text x="206" y="198" fill="#e2e8f0" font-size="7" text-anchor="middle">Sandw</text><text x="206" y="209" fill="#3b82f6" font-size="7" text-anchor="middle">$2.50</text>
-  <rect x="239" y="170" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="189" fill="#e2e8f0" font-size="7" text-anchor="middle">Chicken</text><text x="270" y="198" fill="#e2e8f0" font-size="7" text-anchor="middle">Fingers</text><text x="270" y="209" fill="#3b82f6" font-size="7" text-anchor="middle">$2.25</text>
-  <rect x="303" y="170" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="191" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Large Soup</text><text x="334" y="203" fill="#3b82f6" font-size="7" text-anchor="middle">$1.75</text>
-  <rect x="367" y="170" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="191" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Small Soup</text><text x="398" y="203" fill="#3b82f6" font-size="7" text-anchor="middle">$1.25</text>
-  <!-- Row 5 y=219 -->
-  <rect x="111" y="219" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="241" fill="#e2e8f0" font-size="7" text-anchor="middle">Ham</text><text x="142" y="250" fill="#e2e8f0" font-size="7" text-anchor="middle">Burger</text><text x="142" y="261" fill="#3b82f6" font-size="7" text-anchor="middle">$2.25</text>
-  <rect x="175" y="219" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="241" fill="#e2e8f0" font-size="7" text-anchor="middle">Cheese</text><text x="206" y="250" fill="#e2e8f0" font-size="7" text-anchor="middle">Burger</text><text x="206" y="261" fill="#3b82f6" font-size="7" text-anchor="middle">$2.50</text>
-  <rect x="239" y="219" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="241" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Hot Dog</text><text x="270" y="253" fill="#3b82f6" font-size="7" text-anchor="middle">$1.75</text>
-  <rect x="303" y="219" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="241" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Corn Dog</text><text x="334" y="253" fill="#3b82f6" font-size="7" text-anchor="middle">$1.75</text>
-  <rect x="367" y="219" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="241" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Milk</text><text x="398" y="253" fill="#3b82f6" font-size="7" text-anchor="middle">$0.40</text>
-  <!-- Row 6 y=268 -->
-  <rect x="111" y="268" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="142" y="290" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Extra Veg</text><text x="142" y="302" fill="#3b82f6" font-size="7" text-anchor="middle">$0.25</text>
-  <rect x="175" y="268" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="206" y="290" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Juice</text><text x="206" y="302" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <rect x="239" y="268" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="270" y="290" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Tea</text><text x="270" y="302" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <rect x="303" y="268" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="334" y="290" fill="#e2e8f0" font-size="7.5" text-anchor="middle">Coffee</text><text x="334" y="302" fill="#3b82f6" font-size="7" text-anchor="middle">$0.75</text>
-  <rect x="367" y="268" width="62" height="47" fill="#1c2432" stroke="#1f2937" stroke-width="0.5"/><text x="398" y="289" fill="#e2e8f0" font-size="7" text-anchor="middle">Extra</text><text x="398" y="298" fill="#e2e8f0" font-size="7" text-anchor="middle">Plate</text><text x="398" y="309" fill="#3b82f6" font-size="7" text-anchor="middle">$0.50</text>
-  <!-- Payment row y=317 h=22 -->
-  <rect x="111" y="317" width="62" height="22" fill="#15803d" rx="1"/><text x="142" y="332" fill="#dcfce7" font-size="8" font-weight="700" text-anchor="middle">FULL PAY</text>
-  <rect x="175" y="317" width="62" height="22" fill="#1d4ed8" rx="1"/><text x="206" y="332" fill="#dbeafe" font-size="8" font-weight="700" text-anchor="middle">REDUCED</text>
-  <rect x="239" y="317" width="62" height="22" fill="#6d28d9" rx="1"/><text x="270" y="332" fill="#ede9fe" font-size="8" font-weight="700" text-anchor="middle">FREE</text>
-  <rect x="303" y="317" width="62" height="22" fill="#374151" rx="1"/><text x="334" y="332" fill="#d1d5db" font-size="8" font-weight="700" text-anchor="middle">ADULT</text>
-  <rect x="367" y="317" width="62" height="22" fill="#374151" rx="1"/><text x="398" y="332" fill="#d1d5db" font-size="7.5" font-weight="700" text-anchor="middle">EMPLOYEE</text>
-  <!-- RIGHT PANEL -->
-  <rect x="430" y="22" width="130" height="336" fill="#0f172a"/>
-  <text x="495" y="42" fill="#64748b" font-size="7.5" text-anchor="middle">ACCOUNT BALANCE</text>
-  <rect x="434" y="46" width="122" height="32" fill="#14532d" rx="3"/>
-  <text x="495" y="68" fill="#4ade80" font-size="22" font-weight="800" text-anchor="middle">$4.85</text>
-  <text x="434" y="95" fill="#475569" font-size="7.5">RECENT TRANSACTIONS</text>
-  <line x1="434" y1="99" x2="556" y2="99" stroke="#1f2937" stroke-width="0.5"/>
-  <text x="434" y="111" fill="#94a3b8" font-size="7.5">Pizza Slice</text><text x="556" y="111" fill="#f87171" font-size="7.5" text-anchor="end">-$2.00</text>
-  <text x="434" y="123" fill="#94a3b8" font-size="7.5">Milk</text><text x="556" y="123" fill="#f87171" font-size="7.5" text-anchor="end">-$0.40</text>
-  <text x="434" y="135" fill="#94a3b8" font-size="7.5">Cookie</text><text x="556" y="135" fill="#f87171" font-size="7.5" text-anchor="end">-$0.50</text>
-  <line x1="434" y1="140" x2="556" y2="140" stroke="#1f2937" stroke-width="0.5"/>
-  <text x="434" y="152" fill="#e2e8f0" font-size="8" font-weight="600">Subtotal</text><text x="556" y="152" fill="#f87171" font-size="8" text-anchor="end">-$2.90</text>
-  <!-- Bottom toolbar y=358 h=24 -->
-  <rect x="0" y="358" width="560" height="24" fill="#0f172a"/>
-  <rect x="1" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="31" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Multiply</text>
-  <rect x="63" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="93" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Correction</text>
-  <rect x="125" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="155" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Tax</text>
-  <rect x="187" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="217" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Items Sold</text>
-  <rect x="249" y="359" width="62" height="21" fill="#1e293b" rx="2"/><text x="280" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Mark Tape</text>
-  <rect x="313" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="343" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Pay Cash</text>
-  <rect x="375" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="405" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Total Debit</text>
-  <rect x="437" y="359" width="60" height="21" fill="#1e293b" rx="2"/><text x="467" y="374" fill="#94a3b8" font-size="7" text-anchor="middle">Block Auto</text>
-  <rect x="499" y="359" width="60" height="21" fill="#7f1d1d" rx="2"/><text x="529" y="374" fill="#fca5a5" font-size="7" text-anchor="middle">Void/Search</text>
-</svg>
+  <figure class="shot">
+      <a href="screenshots/2026/pos.webp" target="_blank" rel="noopener"><img src="screenshots/2026/pos.webp" width="1600" height="1054" alt="Register screen with a student account open, menu keys and a $3.75 total"></a>
+      <figcaption>Ringing a lunch and a side at Register 1. Sample district data.</figcaption>
+    </figure>
+</div>
+
+<div class="shots">
+  <div>
+    <h2>It Catches the Second Plate</h2>
+    <p>If a student already had a meal in this service, the cashier sees a STOP sign and the words Already Sold Plate. The second meal does not ring up by itself, and it is left out of the count for your claim.</p>
+    <figure class="shot">
+      <a href="screenshots/2026/pos-second-plate.webp" target="_blank" rel="noopener"><img src="screenshots/2026/pos-second-plate.webp" width="1600" height="1054" alt="Register showing a STOP sign for a student who was already served" loading="lazy"></a>
+      <figcaption>A student comes back for a second lunch. Sample district data.</figcaption>
+    </figure>
+  </div>
+  <div>
+    <h2>It Keeps Serving When the Network Drops</h2>
+    <p>With the program installed on the register, lunch goes on if the connection is lost. Balances, menus and photos are kept on the register. Sales are saved there and sent when the connection returns, each one only once.</p>
+    <figure class="shot">
+      <a href="screenshots/2026/pos-offline.webp" target="_blank" rel="noopener"><img src="screenshots/2026/pos-offline.webp" width="1600" height="1054" alt="Register in offline mode with one saved sale waiting to be sent" loading="lazy"></a>
+      <figcaption>The network is down, one sale is waiting, and the line is still moving. Sample district data.</figcaption>
+    </figure>
   </div>
 </div>
 
 <div class="features-section">
   <h2>Key Features</h2>
   <div class="features-grid">
-    <div class="feature-item"><div class="fi-dot"></div><h4>Touch Screen Operation</h4><p>Runs on any Windows-based touch screen PC — no proprietary hardware required. Use existing equipment or new.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Client/Server Architecture</h4><p>Robust client/server design ensures reliability at every serving station while maintaining centralized data integrity.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Real-Time Eligibility</h4><p>Live connection to COMS-PRO verifies student eligibility status on every transaction — free, reduced, or full price.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Comprehensive Reporting</h4><p>A full library of child nutrition management reports — meal counts, revenue, participation rates, and more.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>USDA Compliance</h4><p>Every transaction is recorded to meet applicable government regulations and NSLP reporting requirements.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Lunch Line Efficiency</h4><p>Designed for throughput. Fast transaction times mean shorter lines and more time for students to eat.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Serving Line Accounting</h4><p>Complete serving line accountability — every meal transaction is logged, timestamped, and traceable.</p></div>
-    <div class="feature-item"><div class="fi-dot"></div><h4>Multi-School Integration</h4><p>Connects across the district's WAN via COMS-PRO. Central office visibility into every cafeteria in real time.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Automatic Meal</h4><p>The meal rings up at the price for that student. Press Block Auto when someone only wants a snack.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Card, Number or Roster</h4><p>Scan a card, type an account number, or tap a name on the roster when a card is left at home.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Meal Status as a Dot</h4><p>A small colored dot beside the name tells the cashier the student's meal status.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Photos and Dietary Notes</h4><p>The student's photo shows when the district has one on file. An allergy or diet note shows right under it.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Cash and Deposits</h4><p>Take cash for a sale, or add a cash or check deposit to the account without leaving the line.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>PIN Sign In</h4><p>Each cashier signs in with a PIN, so every sale has a name on it. A cashier needs a manager's PIN to give a refund.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>A Record of Every Step</h4><p>Sales, voids and corrections go on the register tape. The cashier can mark a line for the manager to look at later.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Training Mode</h4><p>New staff can practice on the real screen. Nothing they ring is recorded.</p></div>
+    <div class="feature-item"><div class="fi-dot"></div><h4>Four Meal Services</h4><p>Breakfast, lunch, snack and after school each have their own menu keys, set by the central office.</p></div>
   </div>
 </div>
 
 <div class="prose-section">
   <div class="prose">
-    <h3>How eMeal Works</h3>
-    <p>eMeal operates as a client/server Point of Sale program on any brand of Windows-based touch screen PC. The touch interface is designed for the realities of a cafeteria environment — gloved hands, fast transactions, minimal training required for serving line staff.</p>
-    <p>At the serving line, the system identifies the student (via PIN or ID card), retrieves their eligibility status in real time from COMS-PRO, records the transaction, and updates account balances instantly. The entire process takes seconds per student.</p>
-    <h3>Integration with the MiChoice Suite</h3>
-    <p>eMeal is the front end of the MiChoice ecosystem. It connects in real time to COMS-PRO (Central Office Management) for eligibility status and district reporting, to FAR-Apps for free and reduced status updates, and to mymealmoney.com for balance pre-payments made by parents online.</p>
-    <p>When a parent pays online at 7pm, the balance is available at the serving line the next morning. When an eligibility determination changes, the new status is live at the POS within minutes — not days.</p>
-    <h3>Reporting Capabilities</h3>
-    <p>eMeal generates a comprehensive library of child nutrition management reports — daily meal counts by category, revenue reconciliation, participation rates by school or district, reimbursable meal tracking, and more. Everything your child nutrition director needs for USDA reporting and operational decision-making.</p>
+    <h3>One Account, Everywhere</h3>
+    <p>The register uses the same student account as the rest of the suite. A payment a parent makes in miMealMoney is on that account, and so is a meal status approved in miFAR. There is no file to load in the morning.</p>
+    <h3>After the Last Student</h3>
+    <p>The cafeteria manager counts the drawers in MiChoice Manager and sees any overage or shortage for each register. The day's meals are already counted by service and by serving line, and they feed the monthly claim in miComs.</p>
+    <h3>From the Tray to the Stockroom</h3>
+    <p>When the day is done, the meals served are used to take the food for that day's menu out of stock. That is where a real food cost per meal comes from.</p>
   </div>
   <div>
-    <div class="sidebar-card">
-      <h4>System Requirements</h4>
-      <ul>
-        <li>Any Windows-based PC</li>
-        <li>Touch screen display</li>
-        <li>Network connectivity (LAN/WAN)</li>
-        <li>Connection to COMS-PRO server</li>
-      </ul>
-    </div>
-    <div class="sidebar-card">
-      <h4>Integrates With</h4>
-      <ul>
-        <li>COMS-PRO Central Office</li>
-        <li>FAR-Apps F&amp;R Processing</li>
-        <li>mymealmoney.com Payments</li>
-        <li>EZ-Task Inventory</li>
-        <li>ETC Time &amp; Attendance</li>
-      </ul>
-    </div>
-    <div class="sidebar-card">
-      <h4>Compliance</h4>
-      <ul>
-        <li>USDA NSLP requirements</li>
-        <li>Free &amp; Reduced eligibility</li>
-        <li>Government meal reporting</li>
-        <li>Reimbursable meal tracking</li>
-      </ul>
-    </div>
+    <div class="sidebar-card"><h4>What You Need</h4><ul><li><span>A touch screen computer at each serving line</span></li><li><span>A barcode scanner if students carry cards</span></li><li><span>A network connection to the district</span></li></ul></div>
+    <div class="sidebar-card"><h4>Reports from the Register</h4><ul><li><span>Meal counts by service and serving line</span></li><li><span>USDA Daily Record of Income</span></li><li><span>Items sold</span></li><li><span>Voids and refunds</span></li><li><span>Account activity</span></li><li><span>Low funds letters</span></li></ul></div>
+    <div class="sidebar-card"><h4>Works With</h4><ul><li><span>MiChoice Manager</span></li><li><span><a href="centralmgmtsoftware.html">miComs Central Office</a></span></li><li><span><a href="feereducedapplicationssoftware.html">miFAR Free &amp; Reduced</a></span></li><li><span><a href="onlinemealpayment.html">miMealMoney</a></span></li><li><span><a href="inventorysoftware.html">miInventory</a></span></li></ul></div>
   </div>
 </div>
 
